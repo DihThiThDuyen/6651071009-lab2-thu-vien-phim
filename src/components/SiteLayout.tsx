@@ -1,6 +1,8 @@
 import { NavLink, Outlet } from 'react-router-dom'
+import { useLanguage } from '../i18n/useLanguage'
 
 function SiteLayout() {
+  const { language, toggleLanguage, copy } = useLanguage()
   const navLinkClass = ({ isActive }: { isActive: boolean }) =>
     `rounded-md px-3 py-2 text-sm font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-dark ${
       isActive
@@ -13,7 +15,7 @@ function SiteLayout() {
       <header className="border-b border-slate-200 bg-white">
         <div className="mx-auto flex w-full max-w-7xl flex-wrap items-center justify-between gap-4 px-6 py-4">
           <NavLink
-            aria-label="Thư viện phim - Trang chủ"
+            aria-label={copy.brandHome}
             className="flex items-center gap-3 rounded-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-dark"
             to="/"
           >
@@ -28,18 +30,28 @@ function SiteLayout() {
                 FRAME
               </span>
               <span className="block text-xs font-medium tracking-widest text-slate-500">
-                THƯ VIỆN PHIM
+                  {copy.brandSubtitle}
               </span>
             </span>
           </NavLink>
 
-          <nav aria-label="Điều hướng chính" className="flex items-center gap-2">
+            <nav aria-label={copy.primaryNavigation} className="flex items-center gap-2">
             <NavLink className={navLinkClass} end to="/">
-              Phim
+                {copy.navMovies}
             </NavLink>
             <NavLink className={navLinkClass} to="/compare">
-              So sánh
+                {copy.navCompare}
             </NavLink>
+              <button
+                aria-label={
+                  language === 'vi' ? copy.switchToEnglish : copy.switchToVietnamese
+                }
+                className="rounded-md border border-slate-300 px-3 py-2 text-sm font-bold text-emerald-dark transition-colors hover:bg-emerald-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-dark"
+                onClick={toggleLanguage}
+                type="button"
+              >
+                {language === 'vi' ? 'EN' : 'VI'}
+              </button>
           </nav>
         </div>
       </header>
@@ -48,7 +60,7 @@ function SiteLayout() {
 
       <footer className="mt-auto border-t border-slate-200 bg-white">
         <div className="mx-auto max-w-7xl px-6 py-5 text-sm text-slate-600">
-          Thư viện phim · Khám phá những câu chuyện đáng xem.
+          {copy.footer}
         </div>
       </footer>
     </div>
