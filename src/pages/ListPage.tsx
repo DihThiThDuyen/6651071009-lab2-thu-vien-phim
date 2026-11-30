@@ -1,9 +1,66 @@
+import { useMemo, useState } from 'react'
 import { movies } from '../data/movies'
 import MovieCard from '../components/MovieCard'
+import MovieFilters from '../components/MovieFilters'
 import { useLanguage } from '../i18n/useLanguage'
+
+const MIN_YEAR = Math.min(...movies.map((movie) => movie.year))
+const MAX_YEAR = Math.max(...movies.map((movie) => movie.year))
 
 function ListPage() {
   const { copy } = useLanguage()
+  const [yearFrom, setYearFrom] = useState(String(MIN_YEAR))
+  const [yearTo, setYearTo] = useState(String(MAX_YEAR))
+  const [ratingFrom, setRatingFrom] = useState('0')
+  const [ratingTo, setRatingTo] = useState('10')
+
+  const lowerYear = yearFrom === '' ? MIN_YEAR : Number(yearFrom)
+  const upperYear = yearTo === '' ? MAX_YEAR : Number(yearTo)
+  const lowerRating = ratingFrom === '' ? 0 : Number(ratingFrom)
+  const upperRating = ratingTo === '' ? 10 : Number(ratingTo)
+
+  const hasInvalidYear =
+    (yearFrom !== '' &&
+      (!Number.isInteger(lowerYear) || lowerYear < 1888 || lowerYear > 2100)) ||
+    (yearTo !== '' &&
+      (!Number.isInteger(upperYear) || upperYear < 1888 || upperYear > 2100)) ||
+    lowerYear > upperYear
+  const hasInvalidRating =
+    (ratingFrom !== '' &&
+      (!Number.isFinite(lowerRating) || lowerRating < 0 || lowerRating > 10)) ||
+    (ratingTo !== '' &&
+      (!Number.isFinite(upperRating) || upperRating < 0 || upperRating > 10)) ||
+    lowerRating > upperRating
+
+  const yearError = hasInvalidYear ? copy.invalidYearRange : ''
+  const ratingError = hasInvalidRating ? copy.invalidRatingRange : ''
+
+  const filteredMovies = useMemo(() => {
+    if (hasInvalidYear || hasInvalidRating) {
+      return []
+    }
+    return movies.filter(
+      (movie) =>
+        movie.year >= lowerYear &&
+        movie.year <= upperYear &&
+        movie.rating >= lowerRating &&
+        movie.rating <= upperRating,
+    )
+  }, [
+    hasInvalidRating,
+    hasInvalidYear,
+    lowerRating,
+    lowerYear,
+    upperRating,
+    upperYear,
+  ])
+
+  const resetFilters = () => {
+    setYearFrom(String(MIN_YEAR))
+    setYearTo(String(MAX_YEAR))
+    setRatingFrom('0')
+    setRatingTo('10')
+  }
 
   return (
     <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-8 sm:px-6 sm:py-10 lg:py-12">
@@ -44,10 +101,33 @@ function ListPage() {
           </p>
         </div>
 
+        <MovieFilters
+          onRatingFromChange={setRatingFrom}
+          onRatingToChange={setRatingTo}
+          onReset={resetFilters}
+          onYearFromChange={setYearFrom}
+          onYearToChange={setYearTo}
+          ratingError={ratingError}
+          ratingFrom={ratingFrom}
+          ratingTo={ratingTo}
+          yearError={yearError}
+          yearFrom={yearFrom}
+          yearTo={yearTo}
+        />
+
+        {filteredMovies.length === 0 && !hasInvalidYear && !hasInvalidRating ? (
+          <p
+            className="mt-8 rounded-xl border border-slate-200 bg-white p-6 text-center text-slate-600"
+            role="status"
+          >
+            {copy.noMoviesMatch}
+          </p>
+        ) : null}
+
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 min-[1025px]:grid-cols-3 min-[1280px]:grid-cols-4">
-        {movies.map((movie) => (
+          {filteredMovies.map((movie) => (
             <MovieCard key={movie.id} movie={movie} />
-        ))}
+          ))}
         </div>
       </section>
     </main>
