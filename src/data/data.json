@@ -11,7 +11,11 @@
     "cast": ["Tim Robbins", "Morgan Freeman", "Bob Gunton"],
     "overview": "After being sentenced to life in Shawshank prison, banker Andy Dufresne forms an unlikely friendship with fellow inmate Red and quietly holds on to hope.",
     "overviewVi": "Bị kết án tù chung thân tại Shawshank, nhân viên ngân hàng Andy Dufresne kết bạn với Red và âm thầm giữ vững niềm hy vọng.",
-    "poster": "linear-gradient(145deg, #182b36 0%, #547c72 48%, #c49a66 100%)"
+    "poster": "posters/01.jpg",
+    "posterAlt": {
+      "en": "Morgan Freeman at the Pentagon in 2023",
+      "vi": "Morgan Freeman tại Lầu Năm Góc năm 2023"
+    }
   },
   {
     "id": 2,
@@ -25,7 +29,11 @@
     "cast": ["Marlon Brando", "Al Pacino", "James Caan"],
     "overview": "The aging head of the Corleone crime family plans his succession as his reluctant son Michael is drawn into the family's violent world.",
     "overviewVi": "Người đứng đầu gia tộc Corleone chuẩn bị người kế vị, trong khi Michael, người con trai vốn muốn đứng ngoài, dần bị cuốn vào thế giới bạo lực của gia đình.",
-    "poster": "linear-gradient(145deg, #171514 0%, #5b2925 52%, #b88749 100%)"
+    "poster": "posters/02.jpg",
+    "posterAlt": {
+      "en": "Francis Ford Coppola at the 2025 Venice Film Festival",
+      "vi": "Francis Ford Coppola tại Liên hoan phim Venice năm 2025"
+    }
   },
   {
     "id": 3,
@@ -39,7 +47,11 @@
     "cast": ["Christian Bale", "Heath Ledger", "Aaron Eckhart"],
     "overview": "Batman and Gotham's allies face the Joker, whose escalating crimes force the city to confront how far it will go to preserve order.",
     "overviewVi": "Batman cùng các đồng minh đối đầu Joker. Những tội ác ngày càng nghiêm trọng buộc Gotham phải tự hỏi thành phố sẽ đi xa đến đâu để giữ gìn trật tự.",
-    "poster": "linear-gradient(145deg, #101820 0%, #35434a 50%, #a6583b 100%)"
+    "poster": "posters/03.jpg",
+    "posterAlt": {
+      "en": "Christian Bale at the 2019 Berlin International Film Festival",
+      "vi": "Christian Bale tại Liên hoan phim quốc tế Berlin năm 2019"
+    }
   },
   {
     "id": 4,
@@ -53,7 +65,11 @@
     "cast": ["Al Pacino", "Robert De Niro", "Diane Keaton"],
     "overview": "Michael Corleone tries to strengthen his family empire while a parallel story follows his father Vito's early years and rise in America.",
     "overviewVi": "Michael Corleone tìm cách củng cố đế chế gia đình, song song với câu chuyện về những năm đầu đời và hành trình gây dựng sự nghiệp của cha anh, Vito.",
-    "poster": "linear-gradient(145deg, #1d1714 0%, #6c3e2d 52%, #c2a16a 100%)"
+    "poster": "posters/04.jpg",
+    "posterAlt": {
+      "en": "Robert De Niro at the 2025 Cannes Film Festival",
+      "vi": "Robert De Niro tại Liên hoan phim Cannes năm 2025"
+    }
   },
   {
     "id": 5,
@@ -67,7 +83,11 @@
     "cast": ["Henry Fonda", "Lee J. Cobb", "Martin Balsam"],
     "overview": "A lone juror asks his eleven peers to reconsider a murder verdict, turning a tense deliberation into a test of evidence and personal bias.",
     "overviewVi": "Một bồi thẩm viên đề nghị mười một người còn lại xem xét lại phán quyết trong vụ án mạng, khiến cuộc nghị án căng thẳng trở thành phép thử về chứng cứ và định kiến.",
-    "poster": "linear-gradient(145deg, #252b2c 0%, #63716c 52%, #c59b63 100%)"
+    "poster": "posters/05.jpg",
+    "posterAlt": {
+      "en": "Empty jury deliberation room at Franklin County Courthouse",
+      "vi": "Phòng nghị án của bồi thẩm đoàn tại Tòa án quận Franklin"
+    }
   },
   {
     "id": 6,
@@ -81,7 +101,11 @@
     "cast": ["Liam Neeson", "Ben Kingsley", "Ralph Fiennes"],
     "overview": "During the Holocaust, German industrialist Oskar Schindler uses his factory and influence to protect Jewish workers from persecution.",
     "overviewVi": "Trong nạn diệt chủng Holocaust, nhà công nghiệp Đức Oskar Schindler dùng nhà máy và tầm ảnh hưởng của mình để bảo vệ những công nhân Do Thái khỏi sự đàn áp.",
-    "poster": "linear-gradient(145deg, #17191b 0%, #55534a 52%, #a33e36 100%)"
+    "poster": "posters/06.jpg",
+    "posterAlt": {
+      "en": "Liam Neeson at the 2012 Deauville Film Festival",
+      "vi": "Liam Neeson tại Liên hoan phim Deauville năm 2012"
+    }
   },
   {
     "id": 7,
@@ -95,7 +119,11 @@
     "cast": ["Elijah Wood", "Viggo Mortensen", "Ian McKellen"],
     "overview": "As the forces of darkness gather around Gondor, Frodo and Sam make their final journey toward Mount Doom to destroy the One Ring.",
     "overviewVi": "Khi thế lực bóng tối vây lấy Gondor, Frodo và Sam thực hiện chặng đường cuối đến Núi Doom để tiêu hủy chiếc Nhẫn Chủ.",
-    "poster": "linear-gradient(145deg, #172b24 0%, #6d7840 50%, #c4934e 100%)"
+    "poster": "posters/07.jpg",
+    "posterAlt": {
+      "en": "Viggo Mortensen at Film Fest Gent in 2020",
+      "vi": "Viggo Mortensen tại Film Fest Gent năm 2020"
+    }
   },
   {
     "id": 8,
@@ -109,7 +137,11 @@
     "cast": ["John Travolta", "Uma Thurman", "Samuel L. Jackson"],
     "overview": "The paths of two hitmen, a boxer, a crime boss and several Los Angeles residents intersect in a darkly comic collection of connected stories.",
     "overviewVi": "Đường đời của hai sát thủ, một võ sĩ quyền Anh, một ông trùm và nhiều cư dân Los Angeles giao nhau trong chuỗi câu chuyện liên kết đầy hài hước đen tối.",
-    "poster": "linear-gradient(145deg, #241916 0%, #9a492e 50%, #d2a34e 100%)"
+    "poster": "posters/08.jpg",
+    "posterAlt": {
+      "en": "Quentin Tarantino at San Diego Comic-Con in 2015",
+      "vi": "Quentin Tarantino tại Comic-Con San Diego năm 2015"
+    }
   },
   {
     "id": 9,
@@ -123,7 +155,11 @@
     "cast": ["Leonardo DiCaprio", "Joseph Gordon-Levitt", "Elliot Page"],
     "overview": "A skilled thief who steals secrets from dreams is offered a chance to return home if he can plant an idea in a target's subconscious.",
     "overviewVi": "Một tên trộm chuyên đánh cắp bí mật trong giấc mơ được hứa cho trở về nhà nếu anh có thể gieo một ý tưởng vào tiềm thức của mục tiêu.",
-    "poster": "linear-gradient(145deg, #17222b 0%, #397579 48%, #c47e4b 100%)"
+    "poster": "posters/09.jpg",
+    "posterAlt": {
+      "en": "Leonardo DiCaprio in 2025",
+      "vi": "Leonardo DiCaprio năm 2025"
+    }
   },
   {
     "id": 10,
@@ -137,7 +173,11 @@
     "cast": ["Brad Pitt", "Edward Norton", "Helena Bonham Carter"],
     "overview": "An insomniac office worker meets the magnetic Tyler Durden, and their underground fight club grows into a movement neither can control.",
     "overviewVi": "Một nhân viên văn phòng mất ngủ gặp Tyler Durden đầy cuốn hút. Câu lạc bộ đánh nhau bí mật của họ dần biến thành phong trào vượt khỏi tầm kiểm soát.",
-    "poster": "linear-gradient(145deg, #202321 0%, #65734d 48%, #b27642 100%)"
+    "poster": "posters/10.jpg",
+    "posterAlt": {
+      "en": "Brad Pitt at the 81st Venice International Film Festival",
+      "vi": "Brad Pitt tại Liên hoan phim quốc tế Venice lần thứ 81"
+    }
   },
   {
     "id": 11,
@@ -151,7 +191,11 @@
     "cast": ["Tom Hanks", "Robin Wright", "Gary Sinise"],
     "overview": "A kind-hearted man from Alabama recounts his life, which unexpectedly intersects with major moments in American history.",
     "overviewVi": "Một người đàn ông hiền hậu đến từ Alabama kể lại cuộc đời mình, nơi anh tình cờ đi qua nhiều dấu mốc quan trọng của lịch sử nước Mỹ.",
-    "poster": "linear-gradient(145deg, #294637 0%, #8da66c 50%, #d4ae69 100%)"
+    "poster": "posters/11.jpg",
+    "posterAlt": {
+      "en": "Tom Hanks in 2023",
+      "vi": "Tom Hanks năm 2023"
+    }
   },
   {
     "id": 12,
@@ -165,7 +209,11 @@
     "cast": ["Clint Eastwood", "Eli Wallach", "Lee Van Cleef"],
     "overview": "Three gunslingers form shifting alliances during the American Civil War as each searches for a buried fortune.",
     "overviewVi": "Ba tay súng liên tục lập rồi phá bỏ liên minh trong thời Nội chiến Hoa Kỳ, khi mỗi người đều truy tìm một kho báu bị chôn giấu.",
-    "poster": "linear-gradient(145deg, #51402c 0%, #a07b45 48%, #c9ad72 100%)"
+    "poster": "posters/12.jpg",
+    "posterAlt": {
+      "en": "Clint Eastwood speaking with Marines at Camp Pendleton",
+      "vi": "Clint Eastwood trò chuyện với lính thủy đánh bộ tại Camp Pendleton"
+    }
   },
   {
     "id": 13,
@@ -179,7 +227,11 @@
     "cast": ["Matthew McConaughey", "Anne Hathaway", "Jessica Chastain"],
     "overview": "With Earth facing a food crisis, a former pilot joins a space mission to search for a habitable world beyond the solar system.",
     "overviewVi": "Khi Trái Đất đối mặt với khủng hoảng lương thực, một cựu phi công tham gia sứ mệnh không gian tìm kiếm hành tinh có thể sinh sống ngoài hệ Mặt Trời.",
-    "poster": "linear-gradient(145deg, #101b32 0%, #354f75 48%, #bd8054 100%)"
+    "poster": "posters/13.jpg",
+    "posterAlt": {
+      "en": "Matthew McConaughey at the 2025 Toronto Film Festival",
+      "vi": "Matthew McConaughey tại Liên hoan phim Toronto năm 2025"
+    }
   },
   {
     "id": 14,
@@ -193,7 +245,11 @@
     "cast": ["Keanu Reeves", "Laurence Fishburne", "Carrie-Anne Moss"],
     "overview": "A computer programmer discovers that the world he knows is a simulated reality and joins a rebellion against the machines controlling it.",
     "overviewVi": "Một lập trình viên phát hiện thế giới mình biết chỉ là thực tại mô phỏng và tham gia cuộc nổi dậy chống lại những cỗ máy đang kiểm soát nó.",
-    "poster": "linear-gradient(145deg, #071b17 0%, #087353 50%, #81a25c 100%)"
+    "poster": "posters/14.jpg",
+    "posterAlt": {
+      "en": "Keanu Reeves at the 2025 Toronto International Film Festival",
+      "vi": "Keanu Reeves tại Liên hoan phim quốc tế Toronto năm 2025"
+    }
   },
   {
     "id": 15,
@@ -207,7 +263,11 @@
     "cast": ["Ray Liotta", "Robert De Niro", "Joe Pesci"],
     "overview": "Henry Hill rises through a New York crime family with his friends, then faces the danger and consequences of the life he chose.",
     "overviewVi": "Henry Hill thăng tiến trong một gia đình tội phạm ở New York cùng bạn bè, rồi phải đối diện với hiểm nguy và hậu quả của cuộc đời mình đã chọn.",
-    "poster": "linear-gradient(145deg, #211819 0%, #6e2d28 50%, #bf8044 100%)"
+    "poster": "posters/15.jpg",
+    "posterAlt": {
+      "en": "Ray Liotta with Winona Ryder and Michael Shannon at TIFF 2012",
+      "vi": "Ray Liotta cùng Winona Ryder và Michael Shannon tại TIFF năm 2012"
+    }
   },
   {
     "id": 16,
@@ -221,7 +281,11 @@
     "cast": ["Jack Nicholson", "Louise Fletcher", "Will Sampson"],
     "overview": "A rebellious new patient challenges the rigid authority of a psychiatric ward and inspires the other residents to question their confinement.",
     "overviewVi": "Một bệnh nhân mới nổi loạn thách thức quyền lực cứng nhắc tại khu điều trị tâm thần và khuyến khích những người khác đặt câu hỏi về cảnh giam hãm của họ.",
-    "poster": "linear-gradient(145deg, #28333a 0%, #728078 50%, #c3a16d 100%)"
+    "poster": "posters/16.jpg",
+    "posterAlt": {
+      "en": "Empty psychiatric ward room photographed at Bohunice Hospital",
+      "vi": "Phòng bệnh trống tại bệnh viện tâm thần Bohunice"
+    }
   },
   {
     "id": 17,
@@ -235,7 +299,11 @@
     "cast": ["Toshirō Mifune", "Takashi Shimura", "Keiko Tsushima"],
     "overview": "A farming village threatened by bandits hires seven samurai, who prepare the residents to defend their home.",
     "overviewVi": "Một ngôi làng nông nghiệp bị bọn cướp đe dọa thuê bảy samurai, những người giúp dân làng chuẩn bị bảo vệ quê nhà.",
-    "poster": "linear-gradient(145deg, #33302b 0%, #8d6245 48%, #c5aa73 100%)"
+    "poster": "posters/17.jpg",
+    "posterAlt": {
+      "en": "Samurai armor photographed by rinpoche",
+      "vi": "Bộ giáp samurai do rinpoche chụp"
+    }
   },
   {
     "id": 18,
@@ -249,7 +317,11 @@
     "cast": ["Rumi Hiiragi", "Miyu Irino", "Mari Natsuki"],
     "overview": "After her parents are transformed in a mysterious spirit world, young Chihiro takes a job at a bathhouse while searching for a way to free them.",
     "overviewVi": "Sau khi cha mẹ bị biến đổi trong thế giới linh hồn bí ẩn, cô bé Chihiro làm việc tại một nhà tắm và tìm cách giải thoát cho họ.",
-    "poster": "linear-gradient(145deg, #18283a 0%, #497b77 50%, #d19b61 100%)"
+    "poster": "posters/18.jpg",
+    "posterAlt": {
+      "en": "Exterior of the Ghibli Museum in Tokyo",
+      "vi": "Lối đi bên ngoài Bảo tàng Ghibli ở Tokyo"
+    }
   },
   {
     "id": 19,
@@ -263,7 +335,11 @@
     "cast": ["Tom Hanks", "Michael Clarke Duncan", "David Morse"],
     "overview": "A death-row guard encounters a gentle prisoner with an extraordinary gift, prompting him to reconsider justice and compassion.",
     "overviewVi": "Một cai ngục khu tử tù gặp người tù hiền lành sở hữu năng lực phi thường, khiến ông suy ngẫm lại về công lý và lòng trắc ẩn.",
-    "poster": "linear-gradient(145deg, #17342b 0%, #52794f 50%, #b4a16d 100%)"
+    "poster": "posters/19.jpg",
+    "posterAlt": {
+      "en": "Portrait of actor Michael Clarke Duncan",
+      "vi": "Ảnh chân dung diễn viên Michael Clarke Duncan"
+    }
   },
   {
     "id": 20,
@@ -277,7 +353,11 @@
     "cast": ["Tom Hanks", "Matt Damon", "Tom Sizemore"],
     "overview": "After the Normandy landings, a squad of American soldiers crosses enemy territory on a mission to bring one missing paratrooper home.",
     "overviewVi": "Sau cuộc đổ bộ Normandy, một tiểu đội lính Mỹ băng qua vùng địch chiếm để tìm và đưa một lính dù mất tích trở về.",
-    "poster": "linear-gradient(145deg, #253334 0%, #6e7865 50%, #b78d5a 100%)"
+    "poster": "posters/20.jpg",
+    "posterAlt": {
+      "en": "Matt Damon signing autographs at the 2008 Toronto International Film Festival",
+      "vi": "Matt Damon ký tặng tại Liên hoan phim quốc tế Toronto năm 2008"
+    }
   },
   {
     "id": 21,
@@ -291,7 +371,11 @@
     "cast": ["Alexandre Rodrigues", "Leandro Firmino", "Phellipe Haagensen"],
     "overview": "In Rio de Janeiro's Cidade de Deus neighborhood, aspiring photographer Rocket watches two boys take sharply different paths amid gang violence.",
     "overviewVi": "Tại khu Cidade de Deus ở Rio de Janeiro, chàng trai muốn làm nhiếp ảnh gia Rocket chứng kiến hai cậu bé chọn những con đường khác nhau giữa bạo lực băng đảng.",
-    "poster": "linear-gradient(145deg, #3e2821 0%, #a34a32 48%, #d19a4c 100%)"
+    "poster": "posters/21.jpg",
+    "posterAlt": {
+      "en": "Fernando Meirelles at the 2008 Toronto premiere of Blindness",
+      "vi": "Fernando Meirelles tại buổi ra mắt phim Blindness ở Toronto năm 2008"
+    }
   },
   {
     "id": 22,
@@ -305,7 +389,11 @@
     "cast": ["Roberto Benigni", "Nicoletta Braschi", "Giorgio Cantarini"],
     "overview": "A playful Italian father uses imagination and humor to shield his young son from the horrors of a concentration camp.",
     "overviewVi": "Một người cha Ý vui tính dùng trí tưởng tượng và sự hài hước để che chở con trai nhỏ khỏi những kinh hoàng trong trại tập trung.",
-    "poster": "linear-gradient(145deg, #344637 0%, #89945e 48%, #d3a768 100%)"
+    "poster": "posters/22.jpg",
+    "posterAlt": {
+      "en": "Roberto Benigni with Gianni Profita",
+      "vi": "Roberto Benigni cùng Gianni Profita"
+    }
   },
   {
     "id": 23,
@@ -319,7 +407,11 @@
     "cast": ["Jodie Foster", "Anthony Hopkins", "Scott Glenn"],
     "overview": "FBI trainee Clarice Starling seeks insight from imprisoned killer Hannibal Lecter to help catch another murderer targeting young women.",
     "overviewVi": "Thực tập sinh FBI Clarice Starling tìm lời gợi ý từ Hannibal Lecter đang bị giam để truy bắt một kẻ sát nhân khác nhắm vào những phụ nữ trẻ.",
-    "poster": "linear-gradient(145deg, #23252a 0%, #5d6757 48%, #aa774d 100%)"
+    "poster": "posters/23.jpg",
+    "posterAlt": {
+      "en": "Portrait of Anthony Hopkins",
+      "vi": "Ảnh chân dung Anthony Hopkins"
+    }
   },
   {
     "id": 24,
@@ -333,6 +425,10 @@
     "cast": ["Song Kang-ho", "Lee Sun-kyun", "Cho Yeo-jeong"],
     "overview": "A struggling family gradually enters the household of a wealthy family, setting off a chain of events that exposes a sharp social divide.",
     "overviewVi": "Một gia đình chật vật từng bước bước vào nhà của một gia đình giàu có, khởi đầu chuỗi biến cố phơi bày khoảng cách xã hội sâu sắc.",
-    "poster": "linear-gradient(145deg, #182a25 0%, #65795b 48%, #bd9a65 100%)"
+    "poster": "posters/24.jpg",
+    "posterAlt": {
+      "en": "Director Bong Joon-ho speaking at an event",
+      "vi": "Đạo diễn Bong Joon-ho phát biểu tại một sự kiện"
+    }
   }
 ]

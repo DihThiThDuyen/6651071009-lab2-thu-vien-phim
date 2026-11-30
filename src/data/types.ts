@@ -11,4 +11,8 @@ export interface Movie {
   overview: string
   overviewVi: string
   poster: string
+  posterAlt: {
+    en: string
+    vi: string
+  }
 }

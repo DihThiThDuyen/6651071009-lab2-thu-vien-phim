@@ -42,7 +42,6 @@ const en = {
   compareTableDescription:
     'Compare release year, IMDb rating, runtime, director, and genres.',
   removeMovieFromComparison: 'Remove {title} from comparison',
-  posterAlt: 'Illustrative poster for {title}',
   genresLabel: 'Genres',
   runtimeUnit: 'min',
   missingMovieEyebrow: 'No results',
@@ -107,7 +106,6 @@ const vi: Record<keyof typeof en, string> = {
   compareTableDescription:
     'Đối chiếu năm phát hành, điểm IMDb, thời lượng, đạo diễn và thể loại.',
   removeMovieFromComparison: 'Xóa {title} khỏi danh sách so sánh',
-  posterAlt: 'Poster minh họa cho phim {title}',
   genresLabel: 'Thể loại',
   runtimeUnit: 'phút',
   missingMovieEyebrow: 'Không có kết quả',

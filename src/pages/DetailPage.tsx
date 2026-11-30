@@ -58,11 +58,17 @@ function DetailPage() {
 
       <article className="mt-6 grid items-start gap-8 lg:grid-cols-[minmax(0,0.82fr)_minmax(0,1.18fr)] lg:gap-12">
         <div
-          aria-label={copy.posterAlt.replace('{title}', title)}
           className="relative mx-auto flex aspect-[2/3] w-full max-w-md flex-col overflow-hidden rounded-3xl p-6 text-white shadow-xl sm:p-8"
-          role="img"
-          style={{ background: movie.poster }}
         >
+          <img
+            alt={movie.posterAlt[language]}
+            className="absolute inset-0 h-full w-full object-cover"
+            decoding="async"
+            height={900}
+            loading="lazy"
+            src={movie.poster}
+            width={600}
+          />
           <div
             aria-hidden="true"
             className="absolute inset-0 bg-slate-950/50"

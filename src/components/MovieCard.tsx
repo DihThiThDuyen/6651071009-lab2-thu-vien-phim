@@ -23,11 +23,17 @@ function MovieCard({ movie }: MovieCardProps) {
         to={`/item/${movie.id}`}
       >
         <div
-          aria-label={copy.posterAlt.replace('{title}', title)}
           className="relative flex aspect-[2/3] flex-col overflow-hidden p-4 text-white sm:p-5"
-          role="img"
-          style={{ background: movie.poster }}
         >
+          <img
+            alt={movie.posterAlt[language]}
+            className="absolute inset-0 h-full w-full object-cover"
+            decoding="async"
+            height={900}
+            loading="lazy"
+            src={movie.poster}
+            width={600}
+          />
           <div
             aria-hidden="true"
             className="absolute inset-0 bg-slate-950/50"
