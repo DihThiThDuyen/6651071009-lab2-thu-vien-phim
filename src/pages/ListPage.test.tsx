@@ -27,7 +27,7 @@ describe('movie list', () => {
       screen.getByRole('heading', { name: 'Danh sách phim' }),
     ).toBeTruthy()
     fireEvent.click(
-      screen.getByRole('button', { name: 'Chuyển sang tiếng Anh' }),
+      screen.getByRole('button', { name: 'EN — Chuyển sang tiếng Anh' }),
     )
     expect(screen.getByRole('heading', { name: 'Movie library' })).toBeTruthy()
 
