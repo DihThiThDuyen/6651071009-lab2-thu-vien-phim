@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title description">
+  <title id="title">Wireframe trang danh sách phim</title>
+  <desc id="description">Bản phác thảo desktop và mobile cho trang danh sách phim, gồm điều hướng, giới thiệu, bộ lọc năm và điểm, lưới phim và thanh so sánh.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f1f5f4; }
+      .screen { fill: #fff; stroke: #34443f; stroke-width: 3; }
+      .line { fill: none; stroke: #75827d; stroke-width: 2; }
+      .soft { fill: #e7ecea; stroke: #a4afaa; stroke-width: 1.5; }
+      .dark { fill: #173a30; }
+      .accent { fill: #d7eee5; stroke: #059669; stroke-width: 2; }
+      .label { font: 700 22px Arial, sans-serif; fill: #173a30; }
+      .text { font: 15px Arial, sans-serif; fill: #42514b; }
+      .small { font: 12px Arial, sans-serif; fill: #52615b; }
+      .white { fill: #fff; font: 700 15px Arial, sans-serif; }
+      .heading { fill: #fff; font: 700 27px Arial, sans-serif; }
+      .cardtitle { font: 700 14px Arial, sans-serif; fill: #26332e; }
+    </style>
+  </defs>
+  <rect class="bg" width="1600" height="1000"/>
+  <text class="label" x="35" y="46">TRANG DANH SÁCH · DESKTOP</text>
+  <text class="label" x="1092" y="46">MOBILE</text>
+
+  <g transform="translate(30 72) scale(.67)">
+    <rect class="screen" width="1440" height="1260" rx="22"/>
+    <rect class="line" x="0" y="0" width="1440" height="92" rx="22"/>
+    <rect class="dark" x="54" y="24" width="46" height="46" rx="10"/>
+    <text class="white" x="72" y="54">F</text>
+    <text class="cardtitle" x="115" y="44">FRAME</text>
+    <text class="small" x="115" y="64">THƯ VIỆN PHIM</text>
+    <text class="text" x="1030" y="55">Phim</text>
+    <text class="text" x="1115" y="55">So sánh</text>
+    <rect class="accent" x="1240" y="26" width="74" height="40" rx="8"/>
+    <text class="cardtitle" x="1261" y="52">EN</text>
+
+    <rect class="dark" x="54" y="128" width="1332" height="250" rx="26"/>
+    <text class="small" x="94" y="184" fill="#d7eee5">BỘ SƯU TẬP PHIM</text>
+    <text class="heading" x="94" y="235">Khám phá thế giới điện ảnh</text>
+    <text class="white" x="94" y="276">24 bộ phim · Thông tin song ngữ Việt / Anh</text>
+    <rect x="94" y="310" width="206" height="42" rx="21" fill="#ffffff" opacity=".16"/>
+    <text class="white" x="115" y="337">24 phim trong thư viện</text>
+
+    <text class="small" x="54" y="426">TUYỂN CHỌN</text>
+    <text class="label" x="54" y="464">Danh sách phim</text>
+    <text class="text" x="1195" y="458">Hiển thị 24 phim</text>
+
+    <rect class="soft" x="54" y="492" width="1332" height="142" rx="18"/>
+    <text class="cardtitle" x="78" y="526">Lọc phim</text>
+    <text class="small" x="78" y="557">TỪ NĂM</text>
+    <rect class="screen" x="78" y="568" width="230" height="44" rx="8"/>
+    <text class="text" x="96" y="596">1990</text>
+    <text class="small" x="338" y="557">ĐẾN NĂM</text>
+    <rect class="screen" x="338" y="568" width="230" height="44" rx="8"/>
+    <text class="text" x="356" y="596">2024</text>
+    <text class="small" x="598" y="557">ĐIỂM TỪ</text>
+    <rect class="screen" x="598" y="568" width="230" height="44" rx="8"/>
+    <text class="text" x="616" y="596">0.0</text>
+    <text class="small" x="858" y="557">ĐIỂM ĐẾN</text>
+    <rect class="screen" x="858" y="568" width="230" height="44" rx="8"/>
+    <text class="text" x="876" y="596">10.0</text>
+    <rect class="accent" x="1130" y="568" width="220" height="44" rx="8"/>
+    <text class="cardtitle" x="1190" y="596">Đặt lại lọc</text>
+
+    <g transform="translate(54 666)">
+      <rect class="screen" width="310" height="360" rx="16"/>
+      <rect class="soft" x="14" y="14" width="282" height="222" rx="10"/>
+      <text class="small" x="28" y="131">ẢNH POSTER</text>
+      <text class="cardtitle" x="18" y="270">Tên phim (VI / EN)</text>
+      <text class="small" x="18" y="297">Năm · Thể loại · IMDb 8.5</text>
+      <rect class="accent" x="18" y="316" width="22" height="22" rx="4"/>
+      <text class="small" x="50" y="332">Chọn để so sánh</text>
+    </g>
+    <g transform="translate(390 666)">
+      <rect class="screen" width="310" height="360" rx="16"/>
+      <rect class="soft" x="14" y="14" width="282" height="222" rx="10"/>
+      <text class="small" x="28" y="131">ẢNH POSTER</text>
+      <text class="cardtitle" x="18" y="270">Tên phim (VI / EN)</text>
+      <text class="small" x="18" y="297">Năm · Thể loại · IMDb 8.1</text>
+      <rect class="accent" x="18" y="316" width="22" height="22" rx="4"/>
+      <text class="small" x="50" y="332">Chọn để so sánh</text>
+    </g>
+    <g transform="translate(726 666)">
+      <rect class="screen" width="310" height="360" rx="16"/>
+      <rect class="soft" x="14" y="14" width="282" height="222" rx="10"/>
+      <text class="small" x="28" y="131">ẢNH POSTER</text>
+      <text class="cardtitle" x="18" y="270">Tên phim (VI / EN)</text>
+      <text class="small" x="18" y="297">Năm · Thể loại · IMDb 7.9</text>
+      <rect class="accent" x="18" y="316" width="22" height="22" rx="4"/>
+      <text class="small" x="50" y="332">Chọn để so sánh</text>
+    </g>
+    <g transform="translate(1062 666)">
+      <rect class="screen" width="310" height="360" rx="16"/>
+      <rect class="soft" x="14" y="14" width="282" height="222" rx="10"/>
+      <text class="small" x="28" y="131">ẢNH POSTER</text>
+      <text class="cardtitle" x="18" y="270">Tên phim (VI / EN)</text>
+      <text class="small" x="18" y="297">Năm · Thể loại · IMDb 8.3</text>
+      <rect class="accent" x="18" y="316" width="22" height="22" rx="4"/>
+      <text class="small" x="50" y="332">Chọn để so sánh</text>
+    </g>
+    <rect x="420" y="1090" width="600" height="92" rx="20" fill="#101b18"/>
+    <text class="white" x="450" y="1128">Đã chọn 2 phim · Chọn thêm tối đa 4</text>
+    <rect x="760" y="1143" width="170" height="48" rx="9" fill="#059669"/>
+    <text class="white" x="793" y="1173">So sánh (2)</text>
+    <text class="white" x="960" y="1173">×</text>
+  </g>
+
+  <g transform="translate(1090 90) scale(.92)">
+    <rect class="screen" width="390" height="844" rx="28"/>
+    <rect class="line" x="0" y="0" width="390" height="92" rx="28"/>
+    <rect class="dark" x="18" y="18" width="42" height="42" rx="9"/>
+    <text class="white" x="32" y="46">F</text>
+    <text class="cardtitle" x="70" y="36">FRAME</text>
+    <text class="small" x="70" y="54">THƯ VIỆN PHIM</text>
+    <text class="small" x="20" y="78">Phim</text>
+    <text class="small" x="96" y="78">So sánh</text>
+    <rect class="accent" x="320" y="22" width="50" height="34" rx="7"/>
+    <text class="small" x="335" y="44">EN</text>
+    <rect class="dark" x="16" y="108" width="358" height="154" rx="20"/>
+    <text class="small" x="34" y="140" fill="#d7eee5">BỘ SƯU TẬP PHIM</text>
+    <text class="white" x="34" y="176">Khám phá phim</text>
+    <text class="white" x="34" y="198">yêu thích của bạn</text>
+    <text class="small" x="34" y="229" fill="#fff">24 phim · VI / EN</text>
+    <text class="label" x="18" y="300">Danh sách phim</text>
+    <rect class="soft" x="16" y="318" width="358" height="148" rx="14"/>
+    <text class="cardtitle" x="30" y="346">Lọc phim</text>
+    <text class="small" x="30" y="375">Năm từ — đến</text>
+    <rect class="screen" x="30" y="384" width="148" height="34" rx="6"/>
+    <text class="small" x="44" y="406">1990</text>
+    <rect class="screen" x="192" y="384" width="164" height="34" rx="6"/>
+    <text class="small" x="206" y="406">2024</text>
+    <text class="small" x="30" y="447">Điểm 0.0 — 10.0  ·  Đặt lại</text>
+    <g transform="translate(16 486)">
+      <rect class="screen" width="170" height="246" rx="12"/>
+      <rect class="soft" x="10" y="10" width="150" height="145" rx="8"/>
+      <text class="small" x="44" y="88">POSTER</text>
+      <text class="cardtitle" x="10" y="180">Tên phim</text>
+      <text class="small" x="10" y="201">Năm · IMDb 8.5</text>
+      <rect class="accent" x="10" y="214" width="18" height="18" rx="3"/>
+      <text class="small" x="34" y="228">So sánh</text>
+    </g>
+    <g transform="translate(204 486)">
+      <rect class="screen" width="170" height="246" rx="12"/>
+      <rect class="soft" x="10" y="10" width="150" height="145" rx="8"/>
+      <text class="small" x="44" y="88">POSTER</text>
+      <text class="cardtitle" x="10" y="180">Tên phim</text>
+      <text class="small" x="10" y="201">Năm · IMDb 8.1</text>
+      <rect class="accent" x="10" y="214" width="18" height="18" rx="3"/>
+      <text class="small" x="34" y="228">So sánh</text>
+    </g>
+    <rect x="16" y="748" width="358" height="78" rx="16" fill="#101b18"/>
+    <text class="white" x="30" y="776">Đã chọn 2 phim</text>
+    <rect x="30" y="788" width="208" height="28" rx="7" fill="#059669"/>
+    <text class="white" x="69" y="808">So sánh (2)</text>
+    <text class="white" x="344" y="807">×</text>
+  </g>
+</svg>
