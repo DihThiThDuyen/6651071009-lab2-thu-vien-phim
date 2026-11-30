@@ -7,40 +7,135 @@ function DetailPage() {
 
   if (!movie) {
     return (
-      <main className="mx-auto min-h-screen max-w-3xl p-6">
-        <h1 className="text-3xl font-bold">Không tìm thấy phim</h1>
-        <Link className="mt-4 inline-block text-emerald-dark underline" to="/">
-          Quay lại danh sách
-        </Link>
+      <main className="mx-auto flex w-full max-w-7xl flex-1 items-center px-4 py-16 sm:px-6">
+        <section
+          aria-labelledby="missing-movie-heading"
+          className="mx-auto max-w-xl rounded-2xl border border-slate-200 bg-white p-8 text-center shadow-sm"
+        >
+          <p className="text-sm font-semibold uppercase tracking-wider text-emerald-dark">
+            Không có kết quả
+          </p>
+          <h1 className="mt-2 text-3xl font-bold" id="missing-movie-heading">
+            Không tìm thấy phim
+          </h1>
+          <p className="mt-3 text-slate-600">
+            Phim này không có trong thư viện hiện tại.
+          </p>
+          <Link
+            className="mt-6 inline-flex rounded-lg bg-emerald-dark px-4 py-2.5 font-semibold text-white hover:bg-emerald focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-dark"
+            to="/"
+          >
+            Về danh sách phim
+          </Link>
+        </section>
       </main>
     )
   }
 
   return (
-    <main className="mx-auto min-h-screen max-w-3xl p-6">
-      <Link className="text-emerald-dark underline" to="/">
-        ← Danh sách phim
+    <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-8 sm:px-6 sm:py-10 lg:py-12">
+      <Link
+        className="inline-flex items-center gap-2 rounded-md text-sm font-semibold text-emerald-dark hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-dark"
+        to="/"
+      >
+        <span aria-hidden="true">←</span>
+        Danh sách phim
       </Link>
-      <article className="mt-8">
-        <h1 className="text-3xl font-bold">{movie.title}</h1>
-        <p className="mt-2 text-slate-600">
-          {movie.year} · {movie.runtime} phút · IMDb {movie.rating}
-        </p>
-        <p className="mt-4">{movie.overview}</p>
-        <dl className="mt-6 grid gap-3">
-          <div>
-            <dt className="font-semibold">Đạo diễn</dt>
-            <dd>{movie.director}</dd>
+
+      <article className="mt-6 grid items-start gap-8 lg:grid-cols-[minmax(0,0.82fr)_minmax(0,1.18fr)] lg:gap-12">
+        <div
+          aria-label={`Poster minh họa cho phim ${movie.title}`}
+          className="relative mx-auto flex aspect-[2/3] w-full max-w-md flex-col overflow-hidden rounded-3xl p-6 text-white shadow-xl sm:p-8"
+          role="img"
+          style={{ background: movie.poster }}
+        >
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-4 rounded-2xl border border-white/30"
+          />
+          <span className="relative text-xs font-semibold tracking-[0.3em] text-white/85">
+            FRAME · {movie.year}
+          </span>
+          <div className="relative mt-auto">
+            <p className="text-sm font-medium uppercase tracking-[0.22em] text-white/85">
+              {movie.genres.join(' · ')}
+            </p>
+            <p className="mt-3 text-3xl font-bold leading-tight drop-shadow sm:text-4xl">
+              {movie.title}
+            </p>
           </div>
-          <div>
-            <dt className="font-semibold">Thể loại</dt>
-            <dd>{movie.genres.join(', ')}</dd>
+          <span className="absolute right-8 top-8 rounded-full bg-slate-950/70 px-4 py-2 text-sm font-bold">
+            IMDb {movie.rating.toFixed(1)}
+          </span>
+        </div>
+
+        <div className="py-2">
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-emerald-dark">
+            Thông tin phim
+          </p>
+          <h1 className="mt-3 text-3xl font-bold leading-tight tracking-tight text-slate-950 sm:text-4xl lg:text-5xl">
+            {movie.title}
+          </h1>
+
+          <div className="mt-6 flex flex-wrap gap-2">
+            {movie.genres.map((genre) => (
+              <span
+                className="rounded-full bg-emerald/10 px-3 py-1.5 text-sm font-medium text-emerald-dark"
+                key={genre}
+              >
+                {genre}
+              </span>
+            ))}
           </div>
-          <div>
-            <dt className="font-semibold">Diễn viên</dt>
-            <dd>{movie.cast.join(', ')}</dd>
-          </div>
-        </dl>
+
+          <p className="mt-8 text-lg leading-8 text-slate-700">
+            {movie.overview}
+          </p>
+
+          <dl className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3">
+            <div className="rounded-xl border border-slate-200 bg-white p-4">
+              <dt className="text-xs font-semibold uppercase tracking-wider text-slate-500">
+                Năm phát hành
+              </dt>
+              <dd className="mt-2 text-lg font-bold text-slate-900">
+                {movie.year}
+              </dd>
+            </div>
+            <div className="rounded-xl border border-slate-200 bg-white p-4">
+              <dt className="text-xs font-semibold uppercase tracking-wider text-slate-500">
+                Thời lượng
+              </dt>
+              <dd className="mt-2 text-lg font-bold text-slate-900">
+                {movie.runtime} phút
+              </dd>
+            </div>
+            <div className="rounded-xl border border-slate-200 bg-white p-4">
+              <dt className="text-xs font-semibold uppercase tracking-wider text-slate-500">
+                Điểm IMDb
+              </dt>
+              <dd className="mt-2 text-lg font-bold text-slate-900">
+                {movie.rating.toFixed(1)} / 10
+              </dd>
+            </div>
+          </dl>
+
+          <dl className="mt-8 space-y-5 border-t border-slate-200 pt-6">
+            <div>
+              <dt className="text-sm font-semibold text-slate-500">Đạo diễn</dt>
+              <dd className="mt-1 font-medium text-slate-900">
+                {movie.director}
+              </dd>
+            </div>
+            <div>
+              <dt className="text-sm font-semibold text-slate-500">
+                Diễn viên
+              </dt>
+              <dd className="mt-1 leading-7 text-slate-900">
+                {movie.cast.join(', ')}
+              </dd>
+            </div>
+          </dl>
+        </div>
       </article>
     </main>
   )
