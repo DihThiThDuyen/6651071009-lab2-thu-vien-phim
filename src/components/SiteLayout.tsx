@@ -1,4 +1,5 @@
 import { NavLink, Outlet } from 'react-router-dom'
+import CompareBar from './CompareBar'
 import { useLanguage } from '../i18n/useLanguage'
 
 function SiteLayout() {
@@ -57,6 +58,7 @@ function SiteLayout() {
       </header>
 
       <Outlet />
+      <CompareBar />
 
       <footer className="mt-auto border-t border-slate-200 bg-white">
         <div className="mx-auto max-w-7xl px-6 py-5 text-sm text-slate-600">

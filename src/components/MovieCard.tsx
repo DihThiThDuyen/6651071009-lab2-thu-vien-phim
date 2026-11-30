@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { useCompare } from '../compare/useCompare'
 import type { Movie } from '../data/types'
 import { useLanguage } from '../i18n/useLanguage'
 import { getMovieTitle } from '../i18n/movieText'
@@ -9,10 +10,14 @@ interface MovieCardProps {
 
 function MovieCard({ movie }: MovieCardProps) {
   const { language, copy, translateGenre } = useLanguage()
+  const { selectedMovieIds, toggleMovie } = useCompare()
   const title = getMovieTitle(movie, language)
+  const isSelected = selectedMovieIds.includes(movie.id)
+  const isSelectionLimitReached = selectedMovieIds.length >= 4 && !isSelected
+  const limitHintId = `compare-limit-${movie.id}`
 
   return (
-    <article className="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-lg">
+    <article className="group relative overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-lg">
       <Link
         className="block rounded-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-dark"
         to={`/item/${movie.id}`}
@@ -63,6 +68,25 @@ function MovieCard({ movie }: MovieCardProps) {
           </ul>
         </div>
       </Link>
+      <label className="absolute left-3 top-3 z-10 inline-flex cursor-pointer items-center gap-2 rounded-lg bg-white/95 px-3 py-2 text-xs font-semibold text-slate-900 shadow-md">
+        <input
+          aria-describedby={
+            isSelectionLimitReached ? limitHintId : undefined
+          }
+          aria-label={copy.compareMovie.replace('{title}', title)}
+          checked={isSelected}
+          className="h-4 w-4 accent-emerald-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-dark"
+          disabled={isSelectionLimitReached}
+          onChange={() => toggleMovie(movie.id)}
+          type="checkbox"
+        />
+        <span>{copy.compareCheckbox}</span>
+      </label>
+      {isSelectionLimitReached ? (
+        <span className="sr-only" id={limitHintId}>
+          {copy.compareMaxReached}
+        </span>
+      ) : null}
     </article>
   )
 }
