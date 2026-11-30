@@ -1,30 +1,53 @@
-import { Link } from 'react-router-dom'
 import { movies } from '../data/movies'
+import MovieCard from '../components/MovieCard'
 
 function ListPage() {
   return (
-    <main className="mx-auto min-h-screen w-full max-w-7xl p-6">
-      <header className="mb-8 flex items-center justify-between">
-        <h1 className="text-3xl font-bold">Thư viện phim</h1>
-        <Link className="font-semibold text-emerald-dark underline" to="/compare">
-          So sánh
-        </Link>
-      </header>
-      <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        {movies.map((movie) => (
-          <li key={movie.id} className="rounded-lg border border-slate-200 p-4">
-            <Link
-              className="font-semibold text-emerald-dark underline"
-              to={`/item/${movie.id}`}
-            >
-              {movie.title}
-            </Link>
-            <p className="mt-2 text-sm text-slate-600">
-              {movie.year} · IMDb {movie.rating}
+    <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-8 sm:px-6 sm:py-10 lg:py-12">
+      <section className="relative isolate overflow-hidden rounded-3xl bg-[#10251f] px-6 py-10 text-white sm:px-10 sm:py-14">
+        <div
+          aria-hidden="true"
+          className="absolute -right-16 -top-24 -z-10 h-72 w-72 rounded-full bg-emerald/20 blur-3xl"
+        />
+        <p className="text-xs font-semibold uppercase tracking-[0.25em] text-emerald-200">
+          Một bộ sưu tập dành cho người mê phim
+        </p>
+        <h1 className="mt-4 max-w-3xl text-3xl font-bold leading-tight sm:text-5xl">
+          Những câu chuyện hay luôn đáng để xem lại.
+        </h1>
+        <p className="mt-4 max-w-2xl text-sm leading-6 text-slate-200 sm:text-base">
+          Khám phá những bộ phim nổi tiếng qua thông tin, điểm IMDb và câu chuyện
+          phía sau mỗi tác phẩm.
+        </p>
+        <p className="mt-8 inline-flex rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-medium">
+          {movies.length} bộ phim trong thư viện
+        </p>
+      </section>
+
+      <section aria-labelledby="movie-list-heading" className="mt-10">
+        <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <p className="text-sm font-semibold uppercase tracking-wider text-emerald-dark">
+              Tuyển chọn
             </p>
-          </li>
+            <h2
+              className="mt-1 text-2xl font-bold tracking-tight text-slate-900"
+              id="movie-list-heading"
+            >
+              Danh sách phim
+            </h2>
+          </div>
+          <p className="text-sm text-slate-600">
+            Đang hiển thị {movies.length} phim
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 min-[1025px]:grid-cols-3 min-[1280px]:grid-cols-4">
+        {movies.map((movie) => (
+            <MovieCard key={movie.id} movie={movie} />
         ))}
-      </ul>
+        </div>
+      </section>
     </main>
   )
 }
