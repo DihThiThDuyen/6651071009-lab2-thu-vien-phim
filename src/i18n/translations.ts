@@ -2,6 +2,7 @@ export type Language = 'vi' | 'en'
 
 const en = {
   documentTitle: 'FRAME | Movie Library',
+  skipToContent: 'Skip to main content',
   brandHome: 'Movie library home',
   brandSubtitle: 'MOVIE LIBRARY',
   primaryNavigation: 'Main navigation',
@@ -67,6 +68,7 @@ const en = {
 
 const vi: Record<keyof typeof en, string> = {
   documentTitle: 'FRAME | Thư viện phim',
+  skipToContent: 'Bỏ qua điều hướng, đến nội dung chính',
   brandHome: 'Trang chủ thư viện phim',
   brandSubtitle: 'THƯ VIỆN PHIM',
   primaryNavigation: 'Điều hướng chính',

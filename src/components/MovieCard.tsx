@@ -30,20 +30,24 @@ function MovieCard({ movie }: MovieCardProps) {
         >
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-3 rounded-xl border border-white/25"
+            className="absolute inset-0 bg-slate-950/50"
           />
-          <span className="relative text-[10px] font-semibold tracking-[0.24em] text-white/85">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-3 z-10 rounded-xl border border-white/25"
+          />
+          <span className="relative z-10 text-[10px] font-semibold tracking-[0.24em] text-white">
             FRAME · {movie.year}
           </span>
-          <div className="relative mt-auto">
-            <p className="text-xs font-medium uppercase tracking-[0.2em] text-white/80">
+          <div className="relative z-10 mt-auto">
+            <p className="text-xs font-medium uppercase tracking-[0.2em] text-white">
               {translateGenre(movie.genres[0])}
             </p>
             <p className="mt-2 text-xl font-bold leading-tight drop-shadow sm:text-2xl">
               {title}
             </p>
           </div>
-          <span className="absolute right-6 top-6 rounded-full bg-slate-950/60 px-3 py-1 text-xs font-bold">
+          <span className="absolute right-6 top-6 z-10 rounded-full bg-slate-950/80 px-3 py-1 text-xs font-bold text-white">
             IMDb {movie.rating.toFixed(1)}
           </span>
         </div>

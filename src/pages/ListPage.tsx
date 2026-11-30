@@ -63,7 +63,11 @@ function ListPage() {
   }
 
   return (
-    <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-8 sm:px-6 sm:py-10 lg:py-12">
+    <main
+      className="mx-auto w-full max-w-7xl flex-1 px-4 py-8 sm:px-6 sm:py-10 lg:py-12"
+      id="main-content"
+      tabIndex={-1}
+    >
       <section className="relative isolate overflow-hidden rounded-3xl bg-[#10251f] px-6 py-10 text-white sm:px-10 sm:py-14">
         <div
           aria-hidden="true"

@@ -10,7 +10,11 @@ function DetailPage() {
 
   if (!movie) {
     return (
-      <main className="mx-auto flex w-full max-w-7xl flex-1 items-center px-4 py-16 sm:px-6">
+      <main
+        className="mx-auto flex w-full max-w-7xl flex-1 items-center px-4 py-16 sm:px-6"
+        id="main-content"
+        tabIndex={-1}
+      >
         <section
           aria-labelledby="missing-movie-heading"
           className="mx-auto max-w-xl rounded-2xl border border-slate-200 bg-white p-8 text-center shadow-sm"
@@ -39,7 +43,11 @@ function DetailPage() {
   const overview = getMovieOverview(movie, language)
 
   return (
-    <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-8 sm:px-6 sm:py-10 lg:py-12">
+    <main
+      className="mx-auto w-full max-w-7xl flex-1 px-4 py-8 sm:px-6 sm:py-10 lg:py-12"
+      id="main-content"
+      tabIndex={-1}
+    >
       <Link
         className="inline-flex items-center gap-2 rounded-md text-sm font-semibold text-emerald-dark hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-dark"
         to="/"
@@ -57,20 +65,24 @@ function DetailPage() {
         >
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-4 rounded-2xl border border-white/30"
+            className="absolute inset-0 bg-slate-950/50"
           />
-          <span className="relative text-xs font-semibold tracking-[0.3em] text-white/85">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-4 z-10 rounded-2xl border border-white/30"
+          />
+          <span className="relative z-10 text-xs font-semibold tracking-[0.3em] text-white">
             FRAME · {movie.year}
           </span>
-          <div className="relative mt-auto">
-            <p className="text-sm font-medium uppercase tracking-[0.22em] text-white/85">
+          <div className="relative z-10 mt-auto">
+            <p className="text-sm font-medium uppercase tracking-[0.22em] text-white">
               {movie.genres.map(translateGenre).join(' · ')}
             </p>
             <p className="mt-3 text-3xl font-bold leading-tight drop-shadow sm:text-4xl">
               {title}
             </p>
           </div>
-          <span className="absolute right-8 top-8 rounded-full bg-slate-950/70 px-4 py-2 text-sm font-bold">
+          <span className="absolute right-8 top-8 z-10 rounded-full bg-slate-950/80 px-4 py-2 text-sm font-bold text-white">
             IMDb {movie.rating.toFixed(1)}
           </span>
         </div>

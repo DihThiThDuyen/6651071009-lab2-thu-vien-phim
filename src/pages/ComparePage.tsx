@@ -14,7 +14,11 @@ function ComparePage() {
 
   if (selectedMovies.length < 2) {
     return (
-      <main className="mx-auto min-h-screen w-full max-w-5xl flex-1 p-6">
+      <main
+        className="mx-auto min-h-screen w-full max-w-5xl flex-1 p-6"
+        id="main-content"
+        tabIndex={-1}
+      >
         <h1 className="text-3xl font-bold">{copy.compareHeading}</h1>
         <p className="mt-4 text-slate-600">
           {selectedMovies.length === 0
@@ -22,7 +26,7 @@ function ComparePage() {
             : copy.compareNeedOneMore}
         </p>
         <Link
-          className="mt-4 inline-block text-emerald-dark underline"
+          className="mt-4 inline-block rounded-sm text-emerald-dark underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-dark"
           to="/"
         >
           {copy.chooseMovies}
@@ -52,11 +56,20 @@ function ComparePage() {
   ]
 
   return (
-    <main className="mx-auto min-h-screen w-full max-w-7xl flex-1 px-4 py-8 sm:px-6 sm:py-10">
+    <main
+      className="mx-auto min-h-screen w-full max-w-7xl flex-1 px-4 py-8 sm:px-6 sm:py-10"
+      id="main-content"
+      tabIndex={-1}
+    >
       <h1 className="text-3xl font-bold">{copy.compareHeading}</h1>
       <p className="mt-2 text-slate-600">{copy.compareTableDescription}</p>
 
-      <div className="mt-6 overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
+      <div
+        aria-label={copy.compareTableDescription}
+        className="mt-6 overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-dark"
+        role="region"
+        tabIndex={0}
+      >
         <table className="w-full min-w-[700px] border-collapse text-left">
           <caption className="sr-only">{copy.compareHeading}</caption>
           <thead className="bg-slate-100">
